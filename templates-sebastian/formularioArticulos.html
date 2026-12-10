@@ -12,4 +12,23 @@
               padding: 40px 20px;
               color: #333;
           }
-          .container 
+
+        <h2>Registro de Articulos</h2>
+
+        <!-- Bloque Jinja2 para la despliegue dinamico de notificaciones -->
+        {% if mensaje %}
+            <div class="alert {% if error %}alert-error{% else %}alert-succes{% endif %}">
+                {{ mensaje }}
+            </div>
+        {% endif %}
+
+        <!-- Formulario con metodo POST hacia la ruta /guardar -->
+        <form action="/guardar" method="POST">
+
+            <!-- Campo 1: Nombre Articulos (Texto) -->
+            <div class="form-group">
+                <label for="nombre_articulos">Nombre Articulos:</label>
+                <input type="text" id="nombre_articulos" name="nombre_articulos" required placeholder="Ej. Gabriel Salazar">
+            </div>
+
+        
