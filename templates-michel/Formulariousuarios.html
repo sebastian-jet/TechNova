@@ -27,4 +27,39 @@ name="nombre_completo" required placeholder="Ej. Michel Angulo">
 
         <!-- Campo 2 ": apellido_Usuario (texto)-->
         <div class="form-group">
-            <label for="apellido_Usuario">Apellido Usuario
+            <label for="apellido_Usuario">Apellido Usuario:</label><input type="email" id="correo_electronico" name="correo_electronico" required placeholder="ejemplo@dominio.com">
+            </div>
+
+            <!-- Campo 3: Edad (Número con rango) -->
+            <div class="form-group">
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad" min="10" max="99" required placeholder="17">
+            </div>
+
+            <!-- Campo 4: nickname (Lista de selección) -->
+            <div class="form-group">
+                <label for="nickname">Motivo de la Visita:</label>
+                <select id="nickname" name="nickname" required>
+                    <option value="" disabled selected>Seleccione una opción</option>
+                    <option value="Asesoría Académica">Asesoría Académica</option>
+                    <option value="Uso de Laboratorio">Uso de Laboratorio</option>
+                    <option value="Trámite Escolar">Trámite Escolar</option>
+                    <option value="Otro">Otro</option>
+                </select>
+            </div>
+
+            <!-- Campo 5: Aceptación de reglamento (Booleano via Checkbox) -->
+            <div class="form-group checkbox-group">
+                <input type="checkbox" id="acepta_reglamento" name="acepta_reglamento" value="si" required>
+                <label for="acepta_reglamento" style="font-weight: normal;">Acepto el reglamento interno del laboratorio</label>
+            </div>
+<!-- Campo 6 ": contrasena usuario (texto)-->
+        <div class="form-group">
+            <label for="apellido_Usuario">Apellido Usuario:</label><input type="email" id="correo_electronico" name="correo_electronico" required placeholder="ejemplo@dominio.com">
+            </div>
+            <button type="submit">Registrar en Supabase</button>
+        </form>
+    </div>
+</body>
+</html>
+
